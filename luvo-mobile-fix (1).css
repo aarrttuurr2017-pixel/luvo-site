@@ -1,0 +1,390 @@
+/* LUVO: мобильная адаптация поверх существующего styles.css */
+@media (max-width: 620px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    width: 100%;
+    height: 70px;
+    padding: 10px 5%;
+    gap: 10px;
+  }
+
+  .brand-name {
+    font-size: 28px;
+    letter-spacing: 3px;
+  }
+
+  .brand small {
+    font-size: 7px;
+    letter-spacing: 3px;
+  }
+
+  .hero {
+    width: 100%;
+    min-height: 610px;
+    padding: 0 6% 52px;
+    align-items: flex-end;
+    overflow: hidden;
+  }
+
+  .hero-image {
+    inset: 0;
+    background:
+      linear-gradient(0deg, #070706 0%, #070706ed 24%, transparent 76%),
+      linear-gradient(90deg, #07070666, transparent 75%),
+      url('assets/hero.jpg') 58% top / auto 76% no-repeat;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  h1 {
+    max-width: 100%;
+    font-size: clamp(34px, 9vw, 42px);
+    line-height: 1.08;
+    letter-spacing: -1.2px;
+    overflow-wrap: anywhere;
+  }
+
+  .lead {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .gold-button {
+    max-width: 100%;
+    padding: 13px 17px;
+    font-size: 12px;
+    white-space: normal;
+  }
+
+  .watch {
+    gap: 8px;
+  }
+
+  .hero-signature {
+    right: 6%;
+    bottom: 13px;
+    font-size: 15px;
+  }
+
+  .section-wrap {
+    width: 100%;
+    max-width: 100%;
+    padding: 26px 5%;
+  }
+
+  .section-heading {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .section-heading h2 {
+    font-size: 24px;
+    line-height: 1.15;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .service-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .service-card {
+    width: 100%;
+    min-width: 0;
+    height: 154px;
+    border-radius: 14px;
+  }
+
+  .service-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .service-card:after {
+    background: linear-gradient(90deg, #09080722 0%, #090807aa 48%, #090807ee 100%);
+  }
+
+  .service-card div {
+    width: 56%;
+    max-width: 56%;
+    padding: 12px 12px 12px 0;
+  }
+
+  .service-card h3 {
+    font-size: 15px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  .service-card p {
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .service-card b {
+    right: 10px;
+    bottom: 10px;
+  }
+
+  .holiday {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-end;
+    gap: 14px;
+    width: 100%;
+    min-height: 470px;
+    margin: 18px auto 0;
+    padding: 24px 6%;
+  }
+
+  .holiday-image {
+    background:
+      linear-gradient(0deg, #06101df2 0%, #06101d99 48%, #06101d22 100%),
+      url('assets/newyear-banner.jpg') 38% center / cover no-repeat;
+  }
+
+  .holiday-copy {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .holiday-copy .script {
+    font-size: 40px;
+    line-height: .95;
+  }
+
+  .holiday-copy .script span {
+    font-size: 34px;
+  }
+
+  .holiday-copy > p:last-child {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .holiday ul {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .holiday li {
+    margin: 3px 0;
+  }
+
+  .gold-button.small {
+    position: static;
+    align-self: flex-start;
+    margin-top: 2px;
+  }
+
+  .how-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .steps {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .steps article {
+    width: 100%;
+    min-width: 0;
+    font-size: 12px;
+  }
+
+  .steps article i {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 8px;
+    font-size: 21px;
+  }
+
+  .steps article b {
+    font-size: 12px;
+  }
+
+  .steps article p {
+    font-size: 11px;
+    line-height: 1.45;
+  }
+
+  .arrow {
+    align-self: center;
+    font-size: 20px;
+    line-height: 1;
+    transform: rotate(90deg);
+  }
+
+  .touch-card {
+    width: 100%;
+    min-height: 150px;
+    padding: 20px;
+    background:
+      linear-gradient(90deg, #080706ee 0%, #080706bb 70%, #08070666 100%),
+      url('assets/how-bg.jpg') center / cover no-repeat;
+  }
+
+  .touch-card h3 {
+    font-size: 20px;
+  }
+
+  .touch-card p {
+    font-size: 11px;
+    line-height: 1.45;
+  }
+
+  .benefits {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 8px;
+    width: 100%;
+  }
+
+  .benefits > div {
+    min-width: 0;
+    border-right: 0;
+  }
+
+  .benefits i {
+    font-size: 28px;
+  }
+
+  .benefits p {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .price-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .price-grid article {
+    width: 100%;
+    min-width: 0;
+    padding: 22px;
+  }
+
+  .price-grid h3 {
+    min-height: 0;
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .price-grid article > p:not(.tag) {
+    min-height: 0;
+    line-height: 1.5;
+  }
+
+  .extra-services {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .final-cta {
+    width: 100%;
+    padding: 38px 5% 30px;
+  }
+
+  .final-cta .script {
+    font-size: 32px;
+    line-height: 1.05;
+  }
+
+  .final-cta h2 {
+    font-size: 21px;
+    line-height: 1.25;
+  }
+
+  .contact-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    min-height: 140px;
+    padding: 24px 5%;
+    text-align: center;
+  }
+
+  .footer > span {
+    font-size: 18px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero {
+    min-height: 590px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  .hero-buttons {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .service-card {
+    height: 145px;
+  }
+
+  .service-card div {
+    width: 60%;
+    max-width: 60%;
+  }
+
+  .section-heading h2 {
+    font-size: 21px;
+  }
+
+  .holiday {
+    min-height: 450px;
+  }
+
+  .holiday-copy .script {
+    font-size: 36px;
+  }
+
+  .holiday-copy .script span {
+    font-size: 30px;
+  }
+}
